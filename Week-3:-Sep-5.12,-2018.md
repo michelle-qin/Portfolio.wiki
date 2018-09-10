@@ -1,5 +1,5 @@
 Updated Paint game to implement joystick function. The goal is to expand applications so that different buttons on external devices (e.g. the joystick) can control different colors on the paint canvas. Specifically, the code is written so that the mouse click results in color white and pressing joystick button results in color red. Currently in debugging stage as the joystick button seems to override the mouse click (i.e. once color changes to red, it won't change back).
-Edited code see below (new segment in block quotes).
+Edited code see below.
 
 
 from random import random

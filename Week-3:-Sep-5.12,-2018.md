@@ -71,7 +71,7 @@ if __name__ == '__main__':
 
 Began working on fixing robotic arm. Learned electrical components and the structure of putting the arduino boards together. Noticed that robotic arm seems to be bypassing the sensor (thus, crashing repeatedly into a post). It seems like the issue was a hardware one, so we used logic analyzer to track the activity in different ports.
 
-Helped in connecting arduino boards for a perpetual motion structure. Further familiarized myself with logic behind hardware. After encountering another problem (the gate on the structure wouldn't open when we called it), we noticed it might be a software problem. Went into the code and found that the sys.path's were not updated. Files were moved/organized, which resulted in rearrangement of files. Updated the code to reflect changes (see below).
+Helped in connecting arduino boards for a perpetual motion structure. Further familiarized myself with logic behind hardware. After encountering another problem (the gate on the structure wouldn't open when we called it), we noticed it might be a software problem. Went into the code and found that the sys.path's were not updated. Since the code was written, documents were moved/organized which resulted in rearrangement of files. Updated the code to reflect changes (see below).
 
 import RPi.GPIO as GPIO 
 sys.path.insert(0, "/home/pi/Documents/RaspberryPiCommon/Libraries/Hardware")
@@ -79,7 +79,7 @@ import Stepper
 sys.path.insert(0, "/home/pi/Documents/RaspberryPiCommon/Libraries/Hardware/RPiMIB")
 import RPiMIB
 
-Continued to run into errors with opening gate. Went back into the code to focus on method "openGate." Realized parameters for RPiMIB.sendPWM may be wrong, as RPiMIB been updated since code was originally written. Played around and tried new numbers (see below - first parameter represents port, second parameter represents amount of power). Still didn't work, currently trouble-shooting. 
+Continued to run into errors with opening gate. Went back into the code to focus on method "openGate." Realized parameters for RPiMIB.sendPWM may be wrong, as RPiMIB has been updated since code was originally written. Played around and tried new numbers (see below - we assumed first parameter represents port, second parameter represents amount of power). Still didn't work, currently trouble-shooting. 
 
     def openGate(self, isOpen):
         if (isOpen == OPEN):

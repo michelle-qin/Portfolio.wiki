@@ -68,4 +68,4 @@ Similarly, gate open/close was reversed. Switched RPiMIB PWM calls. See below:
             RPiMIB.sendPWM(4, 1000)
         self.isGateOpen = isOpen
 
-Why I didn't realize this earlier: when testing the separate components, I had to press the corresponding button twice to open the gate or turn on staircase. At the time, I thought it would be a small issue that I would fix later. But, it explains why the staircase was turning on/off and the gate was opening/closing at undesired times. 
+Why I didn't realize this earlier: when testing the separate components, I had to press the corresponding button twice to open the gate or turn on staircase. At the time, I thought it would be a small issue that I would fix later. But, it explains why the staircase was turning on/off and the gate was opening/closing at undesired times. Now that I fixed it, the individual buttons correspond with action (e.g. when I press "Close Gate" once, the gate closes). 

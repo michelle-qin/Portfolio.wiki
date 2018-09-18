@@ -65,4 +65,7 @@ Above code in main.py was changed to:
             RPiMIB.sendPWM(4, 3500)
         self.isGateOpen = isOpen
         
-3rd issue:
+Now, we have the 3 separate components working on UI: Open/Close Gate, On/Off Staircase, Home/Top Ramp. 
+ 
+3rd issue: "Start" process
+When we run the entire process by touching "Start" on UI, the ramp and gate work at the right time, but the staircase seems to be off (i.e. not turning on when we want it to/when the ball reaches it). Currently working on fixing this. 

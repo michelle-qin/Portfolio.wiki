@@ -52,4 +52,16 @@ def openSPI():
     spi.open(0,0)
     spi.mode = 0
 
+Above code in main.py was changed to:
+    def openGate(self, isOpen):
+        if (isOpen == OPEN):
+            self.ids.gate.text = "Close Gate"
+            print('close gate')
+            RPiMIB.sendPWM(4, 1000)
+        else:
+            self.ids.gate.text = "Open Gate"
+            print('open gate')
+            RPiMIB.sendPWM(4, 3500)
+        self.isGateOpen = isOpen
+        
 3rd issue:

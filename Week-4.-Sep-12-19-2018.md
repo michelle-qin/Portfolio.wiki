@@ -15,7 +15,7 @@ Worked on the "1 Calorie Workout" with my partner, Albert. Specifically, the ras
 
 After much trouble-shooting, we narrowed the error down to a hardware issue (seemed like the board/button was too-sensitive to touch - even if our finger was near the button, the LED would turn off without a button press) or a software issue (Albert had implemented a gate earlier that was designed to prevent the LED turning off in response to other variables - ex: while LED was turned on, when shadows passed by sensor). Finally, realized the issue was with Albert's gate. 
 
-[[images/SensorMaterials.jpg]]
+[images/SensorMaterials.jpg]
 
 Began working on Perpetual Motion.
 1st issue: ramp was crashing into one end. Went into the code, realized the direction of the ramp was reversed (i.e. when the ramp was going to the top, it was coded to go home/to the bottom). Updated it (see below):

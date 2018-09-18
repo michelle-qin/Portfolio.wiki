@@ -13,11 +13,12 @@ while(1):
 
 Worked on the "1 Calorie Workout" with my partner, Albert. Specifically, the raspberrypi sensor on the current model is too slow to detect a mint falling past it. We worked on creating a new and more sensitive sensor using Cypress that could detect the mint faster and be implemented in the model. Learned the logic behind circuits, gates, and flow-chart diagram on Cyrpess. The code was written so that when an object (i.e. a mint) passed the sensor, an LED would turn on; when a button is pressed, the LED would turn off. As we ran the code, we realized a problem: the LED seemed to be turning off at random times without pressing the button.
 
-After much trouble-shooting, we narrowed the error down to a hardware issue (seemed like the board/button was too-sensitive to touch - even if our finger was near the button, the LED would turn off without a button press) or a software issue (Albert had implemented a gate earlier that was designed to prevent the LED turning off in response to other variables - ex: while LED was turned on, when shadows passed by sensor). Finally, realized the issue was with Albert's gate. 
+After trouble-shooting, we narrowed the error down to a hardware issue (seemed like the board/button was too-sensitive to touch - even if our finger was near the button, the LED would turn off without a button press) or a software issue (Albert had implemented a gate earlier that was designed to prevent the LED turning off in response to other variables - ex: while LED was turned on, when shadows passed by sensor). Finally, realized the issue was with Albert's gate. 
 
 [[images/SensorMaterials.JPG]]
+_A photo of the materials that we used for the "1 Calorie Workout" sensor_
 
-Began working on Perpetual Motion.
+Began working on Perpetual Motion. Downloaded Geany.
 1st issue: ramp was crashing into one end. Went into the code, realized the direction of the ramp was reversed (i.e. when the ramp was going to the top, it was coded to go home/to the bottom). Updated it (see below):
 
    rampLength = 730
@@ -32,7 +33,7 @@ Began working on Perpetual Motion.
         else:
             self.ids.ramp.text = "Ramp Home"
 
-2nd issue: gate opening/closing error. Realized that port 4 was actually reading to port 5. Updated the code (see below):
+2nd issue: gate opening/closing error. Realized that port 4 was actually reading to port 7. Updated the code (see below):
 
     def openGate(self, isOpen):
         if (isOpen == OPEN):
@@ -45,4 +46,10 @@ Began working on Perpetual Motion.
             RPiMIB.sendPWM(7, 1000)
         self.isGateOpen = isOpen
 
-3rd issuie
+Worked with mentor Doug to stabilize the issue by going into the RPiMIB.py and added spi.mode = 0. By adding this line, we can change the code to reflect the accurate port. See code below.
+
+def openSPI():
+    spi.open(0,0)
+    spi.mode = 0
+
+3rd issue:

@@ -53,6 +53,7 @@ def openSPI():
     spi.mode = 0
 
 Above code in main.py was changed to:
+
     def openGate(self, isOpen):
         if (isOpen == OPEN):
             self.ids.gate.text = "Close Gate"

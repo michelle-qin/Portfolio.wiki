@@ -69,3 +69,33 @@ Similarly, gate open/close was reversed. Switched RPiMIB PWM calls. See below:
         self.isGateOpen = isOpen
 
 Why I didn't realize this earlier: when testing the separate components, I had to press the corresponding button twice to open the gate or turn on staircase. At the time, I thought it would be a small issue that I would fix later. But, it explains why the staircase was turning on/off and the gate was opening/closing at undesired times. Now that I fixed it, the individual buttons correspond with action (e.g. when I press "Close Gate" once, the gate closes). 
+
+4th issue: Button for "Staircase" only showed "Staircase On" - wouldn't change 
+Realized turnOnStaircase method was missing the "self.ids.staircase.text" line that the gate & ramp had. 
+Updated code see below.
+
+    def turnOnStaircase(self, isOn):
+        if (isOn == True):
+            self.ids.staircase.text = "Staircase Off" #Michelle added this
+            print('staircase on')
+            #RPiMIB.sendPWM(5, 0)
+            RPiMIB.sendPWM(5, int(self.staircaseSpeed) * 100)
+        else: 
+            self.ids.staircase.text = "Staircase On" #Michelle added this
+            print('staircase off')
+            #RPiMIB.sendPWM(5, int(self.staircaseSpeed) * 125)
+            RPiMIB.sendPWM(5, 0)
+        self.isStaircaseOn = isOn
+
+5th issue: when working with the individual gate component, the gate wouldn't fully close when I pressed the button for it to (it would come close, but still leave a gap). Changed value from 1000 to 500 - fixed the problem. Updated code see below:
+
+    def openGate(self, isOpen):
+        if (isOpen == OPEN):
+            self.ids.gate.text = "Close Gate"
+            print('close gate')
+            RPiMIB.sendPWM(4, 4000)
+        else:
+            self.ids.gate.text = "Open Gate"
+            print('open gate')
+            RPiMIB.sendPWM(4, 500)
+        self.isGateOpen = isOpen

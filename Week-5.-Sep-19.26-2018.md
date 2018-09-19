@@ -99,3 +99,19 @@ Updated code see below.
             print('open gate')
             RPiMIB.sendPWM(4, 500)
         self.isGateOpen = isOpen
+
+6th issue: each time I run the file, the staircase slowly moves before pressing any buttons.
+Worked with partner Albert to figure out what's wrong. We traced back to see which method is called when the file is run. Narrowed it down to MyApp().run(). Initial thought was to add a line to that method to turn off the staircase/initialize. Realized that wouldn't work, because the method wouldn't recognize "self" since the "self" would be representing that class. Then, we added random lines of "self.initialize()" throughout the code - our logic was that somewhere, we need to initialize (i.e. turn off staircase, close gate, ramp to home) when the code is run so the staircase would't be moving slowly. 
+
+After troubleshooting, found a commented out method called "def __init__(self, **kwargs" already written in the code. See below:
+
+    def __init__(self, **kwargs):
+        self.initialize()
+
+Seemed like it was describing what we wanted it to do, so we uncommented the method, tried running it, and ran into error. Continued to face troubleshooting - googled "__init__ kivy screen manager", went into slackoverflow and realized we were missing a line " super(Screen,self).__init__(**kwargs)". Added it to the code and it worked. See updated code below.
+
+    def __init__(self, **kwargs):
+        super(Screen,self).__init__(**kwargs)
+        self.initialize()
+
+Why we need that super line: there's a default "__init__" method in the code. If we want to change it, we need to override it using super. 

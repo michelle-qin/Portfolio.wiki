@@ -115,3 +115,20 @@ Seemed like it was describing what we wanted it to do, so we uncommented the met
         self.initialize()
 
 Why we need that super line: there's a default "__init__" method in the code. If we want to change it, we need to override it using super. 
+
+7th issue: the individual gate and staircase buttons would sometimes not work on the 1st toggle (when you press the button the first and second time after running the file). Logic in code seemed fine, and the hardware all matched up. Worked with mentor Nikolai to figure it out. 
+It ended up working when we toggled it twice. Updated code see below.
+
+    def toggleGate(self):
+        self.ids.gate.color = 0.701, 0.560, 0.078, 1
+        print("[debug]", self.isGateOpen)
+        #self.isGateOpen = not self.isGateOpen
+        self.openGate(not self.isGateOpen)
+        #sleep(0.2)
+        self.openGate(not self.isGateOpen)
+        #sleep(0.2)
+        self.openGate(not self.isGateOpen)
+(same for toggleStaircase)
+
+The logic is the same, but we've just added two more lines to toggle it one more time. We think the reason might be because it delays the process a little so the program can understand it.
+Along the way, I learned a more efficient way to synthesize the code. Instead of writing (isOn == False), it's more clear to leave it as (isOn).

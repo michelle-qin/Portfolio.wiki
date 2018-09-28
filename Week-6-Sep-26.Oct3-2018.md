@@ -2,12 +2,13 @@ Noticed an error in the Perpetual Motion machine code where the button wouldn't 
 
 To make it more clear, instead of calling toggle twice, we made a new function that we could use instead. See updated code below. 
 
-def reliableSetPWM(port, PWM):
-    RPiMIB.sendPWM(port, PWM)
-    sleep(0.05) 
-    RPiMIB.sendPWM(port, PWM)
+    def reliableSetPWM(port, PWM):
+        RPiMIB.sendPWM(port, PWM)
+        sleep(0.05) 
+        RPiMIB.sendPWM(port, PWM)
 
 It is implemented as follows:
+
     def openGate(self, isOpen):
         if (isOpen == False):
             self.ids.gate.text = "Open Gate"

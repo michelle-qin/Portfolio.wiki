@@ -54,4 +54,20 @@ Expansion: I want to run the ramp and staircase simultaneously in the Start proc
         self.hardStop()
         self.setAsHome()
 
-Nikolai and I decided to go about this by making a function 
+Nikolai and I decided to go about this by making a function that would use some parts of the Stepper functions, but would avoid the blocking part. This function would be written in the main.py file. Below is what we have, followed by explanations.
+
+    screen = MainScreen(name = 'main')
+    Clock.schedule_interval(screen.update, 1.0/30.0)
+    sm.add_widget(screen)
+
+    def update(self, timeElapsed):
+		#pull ramp state
+        print('update')
+        if self.readSwitch():
+            self.hardStop()
+            self.setAsHome()
+
+These functions act to add a timer that will check (or, update) the ramp status in equal intervals. This way, it will remove the blocking because instead of checking the status at the end, it checks the status throughout the process). Once the self.readSwitch() is true, the ramp will stop and the home will be set to the new position. 
+
+
+Note to self: Another thing I want to do is implement sensors for "perpetually" running process 

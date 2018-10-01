@@ -69,5 +69,6 @@ Nikolai and I decided to go about this by making a function that would use some 
 
 These functions act to add a timer that will check (or, update) the ramp status in equal intervals. This way, it will remove the blocking because instead of checking the status at the end, it checks the status throughout the process). Once the self.readSwitch() is true, the ramp will stop and the home will be set to the new position. 
 
+Another thing I learned today: "self" is only defined in the class that it's in. If you're not in a class, there is no "self". In order to call a function from another class, you have to do "(object name).(method name)". If you're calling the method in the class, it is "(self).(method name)"
 
 Note to self: Another thing I want to do is implement sensors for "perpetually" running process 

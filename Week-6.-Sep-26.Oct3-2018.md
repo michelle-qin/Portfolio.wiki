@@ -37,3 +37,21 @@ Another function Nikolai and I created is resubmitState() which is supposed to a
             self.submitRamp = False
         self.turnOnStaircase(self.isStaircaseOn)
         self.openGate(self.isGateOpen)
+
+New & Strange Error: the ramp was only going up 1/4 of the way when it should've been going to the top of the ramp. 
+Retraced to see if any code was changed - didn't find anything.
+When the ramp goes to the top, it moves the "rampLength" of 730. I replaced that value with 1500 and noticed the ramp went up further (around 1/2 up the ramp). I increased the value to 3000, but that caused the ramp to crash into the top. Tested different values and then ultimately went back to 730, which worked as desired.
+Nikolai explained to me that the problem may have occurred because of inconsistency with the hardware (due to cheap material). He gave some wise advice for software engineers: sometimes, we just have to work around the hardware with the code. 
+
+Expansion: I want to run the ramp and staircase simultaneously in the Start process. The error right now is interfering PWM signals, which causes the staircase to lag and run way more slowly than it should. I worked with Nikolai, who taught me some important concepts. Essentially, Kivy is sending a signal for the ramp to run, and then it blocks any other user-interface touch (such as, a touch to start the staircase) until the ramp is completely done running. We went into the Stepper.py file (where the ramp.home function is defined) to confirm this. See function below (particularly, the while loop, which acts to block any action until the readSwitch() == True, or when the ramp is finished running). 
+
+    def home(self, direction):
+        self.run(direction, self.speed)
+        
+        while self.readSwitch() == False:
+            continue
+            
+        self.hardStop()
+        self.setAsHome()
+
+Nikolai and I decided to go about this by making a function 

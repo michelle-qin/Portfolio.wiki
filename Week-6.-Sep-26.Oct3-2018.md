@@ -96,6 +96,7 @@ In the line (elif (self.isRampHome == TOP) and \
                     (ramp.getStatus() & 0x2) != 0:), we are checking 1) if we want the ramp to be at the top AND 2) if the ramp has reached the top. The second condition took more time to understand and write. Nikolai and I looked into what actually happens when the ramp goes to the top. Our understanding was built as follows (consisted of tracing through different files to see where different functions were defined):
 
 main.py - going to the top, relativeMove is called.
+
     def homeRamp(self, isHome):
         if (isHome == HOME):
             self.ids.ramp.text = "Ramp To Top"
@@ -110,12 +111,14 @@ main.py - going to the top, relativeMove is called.
         self.isRampHome = isHome
 
 Stepper.py - relativeMove is defined here. What is waitMoveFinish()?
+
     def relativeMove(self, distance):
         numberOfSteps = distance * self.microSteps * self.stepsPerUnit
         self.move(int(numberOfSteps))
         self.waitMoveFinish()
 
 Motor.py - waitMoveFinish is defined here. The while loop checks to see if "status" has a 2^1 - if yes, it continues to check status - otherwise, the ramp is at the top and is finished moving.  
+
     def waitMoveFinish(self):
         status = 1
         while status:
@@ -123,6 +126,7 @@ Motor.py - waitMoveFinish is defined here. The while loop checks to see if "stat
             status = not((status >> 1) & 0b1)
 
 Going back to the function we wrote...
+
             elif (self.isRampHome == TOP) and \
                     (ramp.getStatus() & 0x2) != 0:
                 self.notRampSubmissionComplete = False

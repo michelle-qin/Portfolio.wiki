@@ -71,4 +71,75 @@ These functions act to add a timer that will check (or, update) the ramp status 
 
 Another thing I learned today: "self" is only defined in the class that it's in. If you're not in a class, there is no "self". In order to call a function from another class, you have to do "(object name).(method name)". If you're calling the method in the class, it is "(self).(method name)"
 
+Continued working with Nikolai to make the ramp run simultaneously with other functions turning on (i.e., to make the start process more efficiently, we want the ramp to go home AS the staircase turns on and the gate opens). Updated code see below followed by explanations.
+
+We made a new variable called "notRampSubmissionComplete" in the class. This variable helps with deciding when we should stop the ramp by tracking its status (complete/not).
+
+    def update(self, timeElapsed):
+		#pull ramp state
+        print('update')
+        if self.notRampSubmissionComplete:
+            #readSwitch returns true if the ramp is home 
+            if (self.isRampHome == HOME) and ramp.readSwitch():  
+                ramp.hardStop()
+                ramp.setAsHome()
+                self.notRampSubmissionComplete = False
+            #in Motor.py a relativeMove is done if the second bit of 
+            #getStatus is set
+            elif (self.isRampHome == TOP) and \
+                    (ramp.getStatus() & 0x2) != 0:
+                self.notRampSubmissionComplete = False
+
+In the line (if (self.isRampHome == HOME) and ramp.readSwitch():), we are checking 1) if we want the ramp to be home AND 2) if the ramp is at home. If conditions are met, we want to stop the ramp and change the "notRampSubmissionComplete" variable to be false.
+
+In the line (elif (self.isRampHome == TOP) and \
+                    (ramp.getStatus() & 0x2) != 0:), we are checking 1) if we want the ramp to be at the top AND 2) if the ramp has reached the top. The second condition took more time to understand and write. Nikolai and I looked into what actually happens when the ramp goes to the top. Our understanding was built as follows (consisted of tracing through different files to see where different functions were defined):
+
+main.py - going to the top, relativeMove is called.
+    def homeRamp(self, isHome):
+        if (isHome == HOME):
+            self.ids.ramp.text = "Ramp To Top"
+            print('ramp home') 
+            ramp.run(0, ramp.speed)
+        else:
+            self.ids.ramp.text = "Ramp Home"
+            # If PB0 is high
+            print('ramp at top')
+#            print(ramp.getIOState(1, 1))
+#            print(ramp.getIOState(1, 2))
+#            print(ramp.getIOState(1, 3))
+#            print(ramp.getIOState(1, 4))
+#            print(ramp.getIOState(1, 5))
+#            print(ramp.getIOState(1, 6))
+#            print(ramp.getIOState(1, 7))
+#            print(ramp.getIOState(1, 0))
+
+#            if (ramp.getIOState(1, 0) == 0):
+#            ramp.relativeMove(rampLength)
+            ramp.relativeMove(rampLength)           
+            print('ramp done');              
+        self.isRampHome = isHome
+
+Stepper.py - relativeMove is defined here. What is waitMoveFinish()?
+    def relativeMove(self, distance):
+        numberOfSteps = distance * self.microSteps * self.stepsPerUnit
+        self.move(int(numberOfSteps))
+        self.waitMoveFinish()
+
+Motor.py - waitMoveFinish is defined here. The while loop checks to see if "status" has a 2^1 - if yes, it continues to check status - otherwise, the ramp is at the top and is finished moving.  
+    def waitMoveFinish(self):
+        status = 1
+        while status:
+            status = self.getStatus()
+            status = not((status >> 1) & 0b1)
+
+Going back to the function we wrote...
+            elif (self.isRampHome == TOP) and \
+                    (ramp.getStatus() & 0x2) != 0:
+                self.notRampSubmissionComplete = False
+
+The second condition basically converts the binary bit to hex. If the status shares 2^0, that means the ramp is at the top and should be stopped. We didn't write any code to actually stop the code (like the previous block that stops the ramp at home) because in the Motor.py file it doesn't seem like "waitMoveFinish" stops the ramp. 
+
+(Received an interesting lesson from Nikolai on bits...)
+
 Note to self: Another thing I want to do is implement sensors for "perpetually" running process 

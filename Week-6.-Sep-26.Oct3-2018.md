@@ -105,17 +105,6 @@ main.py - going to the top, relativeMove is called.
             self.ids.ramp.text = "Ramp Home"
             # If PB0 is high
             print('ramp at top')
-#            print(ramp.getIOState(1, 1))
-#            print(ramp.getIOState(1, 2))
-#            print(ramp.getIOState(1, 3))
-#            print(ramp.getIOState(1, 4))
-#            print(ramp.getIOState(1, 5))
-#            print(ramp.getIOState(1, 6))
-#            print(ramp.getIOState(1, 7))
-#            print(ramp.getIOState(1, 0))
-
-#            if (ramp.getIOState(1, 0) == 0):
-#            ramp.relativeMove(rampLength)
             ramp.relativeMove(rampLength)           
             print('ramp done');              
         self.isRampHome = isHome

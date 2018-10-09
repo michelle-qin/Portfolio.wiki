@@ -38,3 +38,9 @@ The new code was implemented as follows (work in progress):
             if(self.numberOfCycles < 5):
                 self.auto()
             self.ids.auto.text = "Start"
+
+Throughout the week, we received surface tablets and learned to transfer the files on the raspberry pi to the surface tablet so that we no longer need to use the separate tablet and mouse, and we can use a debugger to check our code. It's been quite the learning process - but it has definitely cleaned up the workplace! I followed my teacher Mr. Harlow's tutorial to set everything up. 
+
+A problem that we were running into was PyCharm wasn't detecting kivy on the main.py file of Perpetual Motion so it wouldn't run the file. To fix that, we had to change the deployment path to /home/pi/kivy/examples/PerpetualMotion 
+
+Now, the file runs. However, a new issue popped up: when I press the "Staircase" and "Gate" buttons, the machine doesn't respond. But, when I press the "Start" it only brings the ramp up. On the other tablet, everything is working as is. Not sure why it's not working on the surface tablet. Currently using PyCharm's debugger to figure it out. 

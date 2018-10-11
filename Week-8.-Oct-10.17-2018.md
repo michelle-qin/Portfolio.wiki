@@ -1,3 +1,3 @@
 Still adjusting to PyCharm and the new Surface Tablet... found out last week that the touch screen on the Surface Tablet wasn't responding (more specifically, the "Start" process was the only function working when the button was pressed, and it only acted with the "Turn On/Off Ramp"). Learned today that there's a reflection problem.. the buttons are projecting in a location that is NOT their button location, which explains why some buttons may act with other functions. This is probably a Kivy problem - will look more into this later.
 
-Another problem - seems that I'm not connected to SPI. 
+Another problem - seems that I'm not connected to SPI. On Tuesday, we realized that a component on my RPi was squeaking whenever the code was running. While I was gone, it was replaced. No longer squeaking, but it seems that it is causing communication issues. 

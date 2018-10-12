@@ -4,3 +4,5 @@ Another problem - seems that I'm not connected to SPI. On Tuesday, we realized t
 Shut the RPi down and took the component off and then put it back on. Works now.
 
 Now, I'm working on implementing comments throughout the code so future classes will be able to understand it. 
+
+Update: Still implementing useful comments throughout the code

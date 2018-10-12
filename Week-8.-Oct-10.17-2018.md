@@ -6,3 +6,11 @@ Shut the RPi down and took the component off and then put it back on. Works now.
 Now, I'm working on implementing comments throughout the code so future classes will be able to understand it. 
 
 Update: Still implementing useful comments throughout the code
+
+Mentor Wade helped me fix the reflection problem. Went into hidinput.py and changed the following:
+
+     invert_y = int(bool(drs('invert_y', 1)))
+
+to
+
+     invert_y = int(bool(drs('invert_y', 0)))

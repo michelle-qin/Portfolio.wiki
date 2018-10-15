@@ -14,3 +14,5 @@ Mentor Wade helped me fix the reflection problem. Went into hidinput.py and chan
 to
 
      invert_y = int(bool(drs('invert_y', 0)))
+
+Update: Still implementing useful comments throughout the code

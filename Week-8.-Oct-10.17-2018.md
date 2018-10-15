@@ -16,3 +16,5 @@ to
      invert_y = int(bool(drs('invert_y', 0)))
 
 Update: Still implementing useful comments throughout the code
+
+Was assigned new assignment today to finish commenting my code for Perpetual Motion and push it to github for future use. Currently figuring out how to push my files to github. Reached a problem where the file is only uploading my account, when it should be uploading to the DPEngineering one. Working with Mr. Harlow to figure this out... trying to make a new remote for git on PyCharm. Stay tuned

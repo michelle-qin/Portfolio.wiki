@@ -2,8 +2,10 @@ Was assigned new assignment today to finish commenting my code for Perpetual Mot
 
 Worked with mentor Nikolai to solve the above problem. On the terminal, it kept saying I was on the master branch. So, we used the terminal to move my files into a new folder and make a new branch "MichelleQin". Then, on PyCharm, we created a remote branch on the dpengineering/project-examples. On that remote branch, I am able to successfully push my files to github. 
 
-Continued to implement codes throughout Perpetual Machine code.
+Continued to implement comments throughout Perpetual Machine code.
 
-Update: continuing to implement codes throughout PM code. 
+Update: continuing to implement comments throughout PM code. 
 
 Writing this here so I don't forget: Nikolai had a good idea to use an incrementing tool (e.g. + and - buttons) to control the number of cycles, rather than a slider. Will work on this later..
+
+Update: Finished comments 

@@ -5,3 +5,5 @@ Worked with mentor Nikolai to solve the above problem. On the terminal, it kept 
 Continued to implement codes throughout Perpetual Machine code.
 
 Update: continuing to implement codes throughout PM code. 
+
+Writing this here so I don't forget: Nikolai had a good idea to use an incrementing tool (e.g. + and - buttons) to control the number of cycles, rather than a slider. Will work on this later..

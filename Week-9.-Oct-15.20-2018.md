@@ -9,3 +9,5 @@ Update: continuing to implement comments throughout PM code.
 Writing this here so I don't forget: Nikolai had a good idea to use an incrementing tool (e.g. + and - buttons) to control the number of cycles, rather than a slider. Will work on this later..
 
 Update: Finished comments 
+
+New Problem: Staircase is not turning off at initialization. Had this problem before, but I fixed it in the code. Not sure why it suddenly isn't working again. Currently, I send 0 PWM to turn the staircase off. I used the logic analyzer and noticed the same signal was sending if the PWM was 0 or 50. CLearly, there is a signal that is being sent to the staircase when there shouldn't be. Talked with Mr. Harlow who suggested proposed approach to disable the PWM completely when turning off the staircase. Looking into how this would be done...

@@ -9,3 +9,5 @@ Useful features to take note of:
 -AxiDraw is controlled through a set of extensions to InkScape - you import or make a drawing in Inkscape, and use the extensions to plot your text or artwork.
 
 Useful manual: https://cdn.evilmadscientist.com/wiki/axidraw/software/AxiDraw_V37r1.pdf
+
+This is a potentially useful link for Direct Capture. In direct capture, you use your computer to record each stroke as it is written, and then save the resulting set of paths as a vector artwork file (sounds like the latter half of the end-goal): https://wiki.evilmadscientist.com/Capturing_Handwriting

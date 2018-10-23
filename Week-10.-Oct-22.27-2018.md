@@ -1,5 +1,9 @@
-Started new project assignment - learning about EggBot. It’s like a 3D printer, but utilizing an actual pen (rather than ink or plastic) to produce a more handmade look. It produces fantastic results and looks pretty simple to operate (the actual board has just an x & y axis and the pen can go up or down)*. I’m in the process of research and learning more about it so when it arrives we can start working on it! 
+Started new project assignment - learning about EggBot’s AxiDraw. It’s like a 3D printer, but utilizing an actual pen (rather than ink or plastic) to produce a more handmade look. It produces fantastic results and looks pretty simple to operate (the actual board has just an x & y axis and the pen can go up or down)*. I’m in the process of research and learning more about it so when it arrives we can start working on it! 
 
 *This is a more sophisticated way to describe it: “The serial protocol specifies the fundamental primitives of how the machine operates— for example moving from position (a1,b1) to position (a2,b2) in duration Δt, with the pen-lift servo motor at position z.“
 
 The end-goal for this project is for the user to control the pen with a joystick or by drawing something on a tablet and having the pen produce it. 
+
+Useful features to take note of:
+-Doesn’t require internet access while preparing files or using AxiDraw
+-AxiDraw is controlled through a set of extensions to InkScape - you import or make a drawing in Inkscape, and use the extensions to plot your text or artwork.

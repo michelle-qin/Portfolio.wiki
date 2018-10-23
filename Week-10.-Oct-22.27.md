@@ -1,3 +1,0 @@
-Started new project assignment - learning about EggBot. It’s like a 3D printer, but utilizing an actual pen (rather than ink or plastic) to produce a more handmade look. It produces fantastic results and looks pretty simple to operate (the actual board has just an x & y axis and the pen can go up or down). I’m in the process of research and learning more about it so when it arrives we can start working on it! 
-
-The end-goal for this project is for the user to control the pen with a joystick or by drawing something on a tablet and having the pen produce it. 

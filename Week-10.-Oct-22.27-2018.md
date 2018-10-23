@@ -7,6 +7,7 @@ The end-goal for this project is for the user to control the pen with a joystick
 Useful features to take note of:
 -Doesn’t require internet access while preparing files or using AxiDraw
 -AxiDraw is controlled through a set of extensions to InkScape - you import or make a drawing in Inkscape, and use the extensions to plot your text or artwork.
+-Can use different materials other than paper (e.g. fabric, t-shirt)
 
 Useful manual: https://cdn.evilmadscientist.com/wiki/axidraw/software/AxiDraw_V37r1.pdf
 

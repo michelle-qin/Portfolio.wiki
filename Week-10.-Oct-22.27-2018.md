@@ -13,3 +13,5 @@ Useful manual: https://cdn.evilmadscientist.com/wiki/axidraw/software/AxiDraw_V3
 
 This is a potentially useful link for Direct Capture. In direct capture, you use your computer to record each stroke as it is written, and then save the resulting set of paths as a vector artwork file (sounds like the latter half of the end-goal): https://wiki.evilmadscientist.com/Capturing_Handwriting
 OR: “You can scan handwritten text, trace it with a bitmap tracing tool, and plot it. This is straightforward, and your AxiDraw will be more than happy to comply.” 
+
+The EiBot Board arrived in the mail. Currently setting it up

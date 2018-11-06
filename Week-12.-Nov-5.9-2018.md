@@ -47,7 +47,6 @@ I separated the if and else blocks and made them into separate functions named t
     lastBeamState = beamState;
     //stepper.processMovement();
   }
-
     void turnOffBeam() {
       digitalWrite(BEAM_BUTTON_LIGHT, LOW);
       digitalWrite(BEAM_LEDS, LOW);

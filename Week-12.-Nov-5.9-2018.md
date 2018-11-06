@@ -10,7 +10,7 @@ Before doing this, I went through the code and implemented comments so I could u
    void updateBeamState() {
      beamState = !digitalRead(BEAM_BUTTON);  
 
-   if (beamState != lastBeamState && beamState == HIGH) {   //if beamState is HIGH      //beamState is whether beam button is on or off
+   if (beamState != lastBeamState && beamState == HIGH) {   //if beamState is HIGH; beamState is beam button on/off
      beamCount = !beamCount;   //make beamCount TRUE
 
    if (beamCount == false) {      //if beamCount is FALSE, make beam button light & LEDs LOW
@@ -35,7 +35,7 @@ I separated the if and else blocks and made them into separate functions named t
    void updateBeamState() {
      beamState = !digitalRead(BEAM_BUTTON);  
 
-   if (beamState != lastBeamState && beamState == HIGH) {   //if beamState is HIGH      //beamState is whether beam button is on or off
+   if (beamState != lastBeamState && beamState == HIGH) {  
      beamCount = !beamCount;   //make beamCount TRUE
 
     if (beamCount == false) {      //if beamCount is FALSE, make beam button light & LEDs LOW

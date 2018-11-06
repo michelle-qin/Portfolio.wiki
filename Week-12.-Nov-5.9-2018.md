@@ -23,7 +23,7 @@ Before doing this, I went through the code and implemented comments so I could u
       digitalWrite(BEAM_LEDS, HIGH);
       Serial.println("[debug] updateBeamState() on");
     }
-  }
+ }
     lastBeamState = beamState;
     //stepper.processMovement();
   }
@@ -43,7 +43,7 @@ I separated the if and else blocks and made them into separate functions named t
     else {    //if beamCount is TRUE, make beam button light & LEDs HIGH
       turnOnBeam();
     }
-  }
+ }
     lastBeamState = beamState;
     //stepper.processMovement();
   }

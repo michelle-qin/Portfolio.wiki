@@ -24,10 +24,9 @@ Before doing this, I went through the code and implemented comments so I could u
       Serial.println("[debug] updateBeamState() on");
     }
   }
-
     lastBeamState = beamState;
     //stepper.processMovement();
-}
+  }
 
 
 I separated the if and else blocks and made them into separate functions named turnOnBeam() and turnOffBeam(). See below:
@@ -45,21 +44,20 @@ I separated the if and else blocks and made them into separate functions named t
       turnOnBeam();
     }
   }
-
     lastBeamState = beamState;
     //stepper.processMovement();
-}
+  }
 
     void turnOffBeam() {
       digitalWrite(BEAM_BUTTON_LIGHT, LOW);
       digitalWrite(BEAM_LEDS, LOW);
       Serial.println("[debug] updateBeamState() off");
-}
+  }
     void turnOnBeam () {
       digitalWrite(BEAM_BUTTON_LIGHT, HIGH);
       digitalWrite(BEAM_LEDS, HIGH);
       Serial.println("[debug] updateBeamState() on");
-}
+  }
 
 Then, in loop(), I added the following:
 

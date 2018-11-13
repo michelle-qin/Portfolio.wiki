@@ -84,3 +84,4 @@ To fix that, I worked with Wade to implement the code below:
   }
 
 That code works. Now, onto the second part of our goal - having the user control override the timer. This is a little bit trickier. Work in progress . . . 
+Also noticed that the motor is kinda wonky now with the above implementation

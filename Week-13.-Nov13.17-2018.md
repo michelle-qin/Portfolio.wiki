@@ -69,19 +69,18 @@ However, I noticed a problem with this code: it starts the timer irrelevant of t
 
 To fix that, I worked with Wade to implement the code below:
 
-  if (beamState == HIGH)
+    if (beamState == HIGH)
   {
     startTime = millis();
     endTime = startTime + 5000;
     buttonPressed = true;
     while (millis() < endTime)
     {
-        beamCount = !beamCount;
-        turnOffBeam();
-        break;
-      }
-      
-    }
-    turnOffBeam();
+
+     }
+       turnOffBeam();
+        beamState = LOW;
+        beamCount = false;
+  }
 
 That code works. Now, onto the second part of our goal - having the user control override the timer. This is a little bit trickier. Work in progress . . . 

@@ -111,3 +111,9 @@ Talked with Mr. Harlow and reorganized the project goals:
 >    -when motor is turned OFF, reset encoder to 0
 
 There are some difficulties with step 2 part 3... A part of that is due to my lack of understanding of timers and timer interrupts. Proposed new approach: use external interrupts. 
+
+With the 11/9 version of Zoetrope pushed to GitHub, the code works in that:
+1) it allows user to control when to turn on/off button regardless of timer
+2) has a timer that turns off beam after a certain amount of time
+Issue:
+3) the timer does not start & end according to button press

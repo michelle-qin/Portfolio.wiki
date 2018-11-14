@@ -89,16 +89,17 @@ Also noticed that the motor is kinda wonky now with the above implementation
 Talked with Mr. Harlow and reorganized the project goals:
 
 > **1. When the Motor Button is Pressed to turn ON**
-> -turn on the motor
-> -start the timer
-> -check encoder - _if moved, restart timer at new speed_
-> -check user control - _if motor button is pressed, turn off motor, reset encoder speed to 0, and stop timer_
+>    -turn on the motor
+>    -start the timer
+>    -check encoder - _if moved, restart timer at new speed_
+>    -check user control - _if motor button is pressed, turn off motor, reset encoder speed to 0, and stop timer_
 
 > **2. When the Beam Button is Pressed to turn ON**
-> -turn on the beam
-> -start the timer
-> -check user control - _if beam button is pressed, turn off beam and stop timer_
+>    -turn on the beam
+>    -start the timer
+>    -check user control - _if beam button is pressed, turn off beam and stop timer_
 
 > **3. Reset Encoder**
-> -when motor is turned OFF, reset encoder to 0
+>    -when motor is turned OFF, reset encoder to 0
 
+There are some difficulties with step 2 part 3... A part of that is due to my lack of understanding of timers and timer interrupts. Proposed new approach: use external interrupts. 

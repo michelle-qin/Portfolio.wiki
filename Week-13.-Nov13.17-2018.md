@@ -118,3 +118,8 @@ With the 11/9 version of Zoetrope pushed to GitHub, the code works in that:
 
 Issue:
 3) the timer does not start & end according to button press
+
+
+Now, the timer works with the following features: turns on the beam, starts the timer, checks the user control, turns off timer when user control overrides
+
+However, currently encountering some difficulties with encoder. It seems that as the encoder is being moved, it's possible the timer can go off and close the timer. This is clearly not ideal. I'm thinking about implementing code to turn off the timer and restart it each time the encoder is moved. 

@@ -1,0 +1,1 @@
+Thanksgiving Break! No school this week. 

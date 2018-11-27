@@ -81,6 +81,7 @@ To fix this, I added statements in turnOffMotor() to reset the potentiometer val
   `outputVal = 0;`
 `}`
 
+
 Future Work:
 -test trials - overlapping timers
 -commenting

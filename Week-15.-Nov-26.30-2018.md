@@ -85,7 +85,4 @@ Noticed that with this setup, overlapping timers causes a problem. Since there i
 
 To fix this, I worked with Mr. Harlow and Ken to try to implement a second timer. After some research, we realized that there is no "Timer2", but there is a "Timer3" that we can use with arduino. Thus, we downloaded a zip file similar to Timer1 (the initial timer that we have currently implemented) for Timer3 that has the same methods and such. I included the TimerThree.h library into the arduino file. I changed some of the print lines to differentiate "timer for motor" and "timer for beam" rather than simply "timer". Also, included a new variable that resets the new timer. Now, it seems to be working. When motor is turned on, any button press from the beam will reset the timer for both timers so they can work together. When motor is turned off, the beam will turn off after its timer. 
 
-Future Work:
--test trials - overlapping timers
--commenting
--push to GitHub
+Began documenting the code, and pushed new version of code to GitHub.

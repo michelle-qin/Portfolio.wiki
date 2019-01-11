@@ -1,0 +1,3 @@
+Note: This week's portfolio was replaced by a presentation shared with the juniors about the projects that I've completed/worked on this year thus far. My presentation can be found here: https://docs.google.com/presentation/d/1DJr5YMw4EeU8fUxdi8reaOTDWXPeMgq-iWt-MKUhHtg/edit?usp=sharing
+
+My synopsis can be found here: https://docs.google.com/document/d/1XLlxcHhX5W9ASq1nQKWT_UZ-Xd9ESCA74drdxVe0zpM/edit?usp=sharing

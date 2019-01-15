@@ -1,3 +1,3 @@
-Finishing up some things with SPS code...
+The arduino board for the SnakePendulum was implemented to the kiosk and it turned out there were slight issues/modifications needed to the code. For one, the red and green pins needed to be switched. The time period also needed to be elongated from 10/20 seconds to 90 seconds. As we tested the code, new issues arose (but they were separate from the code). The pendulum didn't move when the button was pressed to move it (however, the piston light turned green, indicating that the code was correct). To fix this, Mr. Gibson tinkered with the air pressure levels in the piston and it turned out to work. Another issue that we noticed: when the pendulum was in movement, the pendulum was shaky. We suspect this has to do with the weight of the balls. This is potentially problematic as it could mess with the ball's movement. Project Design team is working on modifications.
 
-Will push to GitHub
+Since my code seems to be working as it should (so far no code-specific errors), I committed it to GitHub. The most recent code can be found there. 

@@ -4,7 +4,7 @@ Since my code seems to be working as it should (so far no code-specific errors),
 
 I'm currently still experimenting and learning how to use the adafruit circuit playground express. I'm following a great, thorough tutorial on Adafruit to get familiar with the basics, which will hopefully give me a strong foundation to code the actual product that will be implemented in the "Ball Wall" project. Currently, I'm coding the playground using Python. 
 Here are some of the essential pieces I've learned so far:
-* link a LED at different time lengths
+* Blink a LED at different time lengths
 * Turn on/off a LED using 1 and 2 buttons
 * Fade a LED
 * Generate and play a sine wave sound

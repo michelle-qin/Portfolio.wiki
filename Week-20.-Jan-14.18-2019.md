@@ -10,3 +10,5 @@ Here are some of the essential pieces I've learned so far:
 * Generate and play a sine wave sound
 * Use the capacitive touch
 
+My goals for next week:
+Today (Friday), Mr. Harlow told me the new project parts have arrived and a student this afternoon will wire the parts together so I should be able to program it next week. I will be transferring the knowledge/skills I've gained this week to the new product (programming environment is the same for both boards).

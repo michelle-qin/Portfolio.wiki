@@ -48,4 +48,4 @@ As with every tutorial, I try to understand the code as best as I can. This time
 
 This week, I received the product that will be implemented in the Ball Wall. It is composed of 3 different Adafruit boards (M4 Express Feather (3857), Servo (2928), and Stepper (2927)). I've played with it a little, connecting it to my tablet and downloading required files. I checked into the tutorial for the Feather board and it's quite similar (if not exactly the same) as the tutorial I was following for the playground. I'm still using CircuitPython to program the board. 
 
-Now, I'm looking into how I can control a servo motor with this board. This is still a work in progress, so more to come later!
+Since I've already caught up with most of the basics from the playground tutorial, I'm looking into how I can control a servo motor with this board. This is still a work in progress, so more to come later!

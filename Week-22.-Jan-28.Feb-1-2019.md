@@ -6,4 +6,9 @@ Fixed the issue! Here's the experience:
 - Note: Something that I learned. When downloading files from Adafruit's GitHub page to bring onto the drive, I would clone the files into my Downloads and drag them onto the drive from there. While functional, this wasn't the most efficient path. I learned that to direct the git bash to the drive you use this line:
 cd /D   _in this case, the file was named CIRCUITPY (D:)_
 From there, you can directly clone files into the drive.
--
+- After getting the necessary dependencies, we were still encountering issues - the servo motor would not move. We went though some trial and error, resetting the board (which fixed a serial monitor issue) and looking through some Adafruit documentation/tutorials.
+- Finally, on one of the Adafruit documentation, we found this line "To edit code, open the code.py file on your CIRCUITPY drive into your editor." Currently, we were running our code on a file named "main.py" We loaded the code from our "main.py" file into a file named "code.py" and it worked! 
+
+While a tedious process, I learned a lot and gained very supportive mentorship from Ken, Mr. Miller, Nikolai, and Mr. Harlow! 
+
+Now that the servo motor is working, my next goal is to operate the servo motor with a proximity sensor. I was told that another student will solder a proximity sensor to the board sometime so hopefully I can do that soon! 

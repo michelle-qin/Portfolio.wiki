@@ -1,1 +1,9 @@
 I'm continuing to work on the combination board - the M4 Express Feather, Servo, and Stepper adafruit boards. Last week, I connected a servo motor to the servo board and attempted to get a twitch out of it. Unfortunately, nothing happened last week. This week, I worked with mentor Nikolai and what we found was if we inputted each line of my code into the serial console, the servo motor moved. However, the code itself in the main block of the text editor is not being read when it's run (I even added in print statements and got zip out of it). Nikolai and I were looking into the UF2 Bootloader and it's still a mystery to be solved -- seems much more complicated than expected.
+
+Fixed the issue! Here's the experience:
+- Yesterday (Monday, 1/28), I talked with Mr. Miller about the issue and he did some research to look into it. What he found was a ReadMe file on the Adafruit_CircuitPython_ServoKit repo that stated there were 3 dependencies the driver replied on. I looked into the files on the CircuitPy drive and realized that I had only 1 of the dependencies on there - I needed to bring in the other 2.
+- I tried to download the other 2 on the drive but encountered an error because there was very room left on the drive. After lots of trials trying to delete random files on the library and encountering protest from the board, I worked with Ken who found a large file named "examples" on the drive that we could completely erase. After deleting that file, there was enough room to download the other 2 dependencies.
+- Note: Something that I learned. When downloading files from Adafruit's GitHub page to bring onto the drive, I would clone the files into my Downloads and drag them onto the drive from there. While functional, this wasn't the most efficient path. I learned that to direct the git bash to the drive you use this line:
+cd /D   _in this case, the file was named CIRCUITPY (D:)_
+From there, you can directly clone files into the drive.
+-

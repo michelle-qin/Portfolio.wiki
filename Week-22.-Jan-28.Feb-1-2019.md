@@ -23,3 +23,13 @@ My code for moving the servo:
     `sleep(2)`
 
 Now that the servo motor is working, my next goal is to operate the servo motor with a proximity sensor. I was told that another student will solder a proximity sensor to the board sometime so hopefully I can do that soon! 
+
+Useful Note:
+Here's what the colors and blinking mean:
+
+steady GREEN: code.py (or code.txt, main.py, or main.txt) is running
+pulsing GREEN: code.py (etc.) has finished or does not exist
+steady YELLOW at start up: (4.0.0-alpha.5 and newer) CircuitPython is waiting for a reset to indicate that it should start in safe mode
+pulsing YELLOW: Circuit Python is in safe mode: it crashed and restarted
+steady WHITE: REPL is running
+steady BLUE: boot.py is running

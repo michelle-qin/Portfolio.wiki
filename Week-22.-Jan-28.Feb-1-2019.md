@@ -12,13 +12,14 @@ From there, you can directly clone files into the drive.
 While a tedious process, I learned a lot and gained very supportive mentorship from Ken, Mr. Miller, Nikolai, and Mr. Harlow! 
 
 My code for moving the servo:
-from adafruit_servokit import ServoKit
-from time import sleep
-kit = ServoKit(channels=8)
+`from adafruit_servokit import ServoKit`
+`from time import sleep`
+`kit = ServoKit(channels=8)`
 
-while True:
-    kit.servo[0].angle = 0
-    sleep(2)
-    kit.servo[0].angle = 0
-    sleep(2)
-Now that the servo motor is working, my next goal is to operate the servo motor with a proximity sensor. I was told that another student will solder a proximity sensor to the board sometime so hopefully I can do that soon! 
+`while True:`
+    `kit.servo[0].angle = 0`
+    `sleep(2)`
+    `kit.servo[0].angle = 0`
+    `sleep(2)`
+Now that the servo mo
+tor is working, my next goal is to operate the servo motor with a proximity sensor. I was told that another student will solder a proximity sensor to the board sometime so hopefully I can do that soon! 

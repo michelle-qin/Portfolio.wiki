@@ -21,5 +21,5 @@ My code for moving the servo:
     `sleep(2)`
     `kit.servo[0].angle = 0`
     `sleep(2)`
-Now that the servo mo
-tor is working, my next goal is to operate the servo motor with a proximity sensor. I was told that another student will solder a proximity sensor to the board sometime so hopefully I can do that soon! 
+
+Now that the servo motor is working, my next goal is to operate the servo motor with a proximity sensor. I was told that another student will solder a proximity sensor to the board sometime so hopefully I can do that soon! 

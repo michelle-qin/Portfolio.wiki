@@ -26,13 +26,17 @@ Now that the servo motor is working, my next goal is to operate the servo motor 
 
 Useful Note:
 Here's what the colors and blinking mean:
+* steady GREEN: code.py (or code.txt, main.py, or main.txt) is running
+* pulsing GREEN: code.py (etc.) has finished or does not exist
+* steady YELLOW at start up: (4.0.0-alpha.5 and newer) CircuitPython is waiting for a reset to indicate that it should start in safe mode
+* pulsing YELLOW: Circuit Python is in safe mode: it crashed and restarted
+* steady WHITE: REPL is running
+* steady BLUE: boot.py is running
 
-steady GREEN: code.py (or code.txt, main.py, or main.txt) is running
-pulsing GREEN: code.py (etc.) has finished or does not exist
-steady YELLOW at start up: (4.0.0-alpha.5 and newer) CircuitPython is waiting for a reset to indicate that it should start in safe mode
-pulsing YELLOW: Circuit Python is in safe mode: it crashed and restarted
-steady WHITE: REPL is running
-steady BLUE: boot.py is running
+The proximity sensor was added on but it experienced some shorting which fried the board, making it unusable. We just ordered a new board so I'll get back to this next week!
+
+Starting on a new project... Kinetic Maze.
+The Kinetic Maze is a large circular maze that moves according to the user's body movement. We want to program a camera that is compatible to raspberry pi to replace a Kinetic that can detect human body movement. Thus far, I've been doing research for this - check the links I found below!
 
 KINETIC MAZE LINKS (Detecting human body/movement skeleton with raspberry pi)
 * Deep Learning based Human Pose Estimation using OpenCV ( C++ / Python ): https://www.learnopencv.com/deep-learning-based-human-pose-estimation-using-opencv-cpp-python/

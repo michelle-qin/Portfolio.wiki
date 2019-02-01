@@ -33,3 +33,23 @@ steady YELLOW at start up: (4.0.0-alpha.5 and newer) CircuitPython is waiting fo
 pulsing YELLOW: Circuit Python is in safe mode: it crashed and restarted
 steady WHITE: REPL is running
 steady BLUE: boot.py is running
+
+KINETIC MAZE LINKS (Detecting human body/movement skeleton with raspberry pi)
+* Deep Learning based Human Pose Estimation using OpenCV ( C++ / Python ): https://www.learnopencv.com/deep-learning-based-human-pose-estimation-using-opencv-cpp-python/
+* Code from article above: https://github.com/spmallick/learnopencv/tree/master/OpenPose
+* Camera Module V2: https://www.raspberrypi.org/products/camera-module-v2/
+* Flex Cable for Camera Module V2: https://www.adafruit.com/product/2144?gclid=EAIaIQobChMI0_DX58yW4AIVg7lkCh2E2wyuEAYYAiABEgKs9_D_BwE
+* Raspbian Stretch: Install OpenCV 3 + Python on your Raspberry Pi: https://www.pyimagesearch.com/2017/09/04/raspbian-stretch-install-opencv-3-python-on-your-raspberry-pi/
+* Detect a person's motion and identify his body parts moving forward towards camera on Android: https://stackoverflow.com/questions/38519366/detect-a-persons-motion-and-identify-his-body-parts-moving-forward-towards-came
+* Code for android motion detection: https://github.com/phishman3579/android-motion-detection
+* Video (Human body skeleton detection and tracking using OpenCV): https://www.youtube.com/watch?v=OfDdNv-bMBo 
+* Presentation (HUMAN BODY SKELETON DETECTION & TRACKING): 
+https://prezi.com/gc3be0nmd9zi/human-body-skeleton-detection-tracking/#_=_
+* Video (It's Triggy! | Body Tracking with Python (OpenCV2 Library)): https://www.youtube.com/watch?v=gPeeFCvJOWA
+ 
+BALL TRACKING
+* Code: https://pastebin.com/nrh2xNNT
+* Raspberry Pi Ball Tracking: https://www.instructables.com/id/Raspberry-Pi-Ball-tracking/
+
+EXTRA STUFF:
+* Face tracking: https://www.instructables.com/id/RasPi-OpenCV-Face-Tracking/

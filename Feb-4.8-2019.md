@@ -11,29 +11,29 @@ logitech hd webcam c270
 what camera to use with open cv and raspberry pi
 
 Coded the Featherwing to move servo with proximity sensor (i.e. is metal is detected by the sensor, the motor will move). My code is below:
-from adafruit_servokit import ServoKit
-from time import sleep
-import board
-from digitalio import DigitalInOut, Direction, Pull
-kit = ServoKit(channels=8)
+`from adafruit_servokit import ServoKit`
+`from time import sleep`
+`import board`
+`from digitalio import DigitalInOut, Direction, Pull`
+`kit = ServoKit(channels=8)`
 
-# For Gemma M0, Trinket M0, Metro M0 Express, ItsyBitsy M0 Express, Itsy M4 Express
-sensor = DigitalInOut(board.D5)
-# switch = DigitalInOut(board.D5)  # For Feather M0 Express, Feather M4 Express
-# switch = DigitalInOut(board.D7)  # For Circuit Playground Express
-sensor.direction = Direction.INPUT
-sensor.pull = Pull.UP
+`# For Gemma M0, Trinket M0, Metro M0 Express, ItsyBitsy M0 Express, Itsy M4 Express`
+`sensor = DigitalInOut(board.D5)`
+`# switch = DigitalInOut(board.D5)  # For Feather M0 Express, Feather M4 Express`
+`# switch = DigitalInOut(board.D7)  # For Circuit Playground Express`
+`sensor.direction = Direction.INPUT`
+`sensor.pull = Pull.UP`
 
-j = 0
+`j = 0`
 
-while True:
-    # We could also do "led.value = not switch.value"!
-    if sensor.value:
-        print("Hello")
-    else:
-        if (j%2 == 0):
-            kit.servo[0].angle = 180
-        else:
-            kit.servo[0].angle = 0
-    sleep(0.01)  # debounce delay
-    j = j + 1
+`while True:`
+    `# We could also do "led.value = not switch.value"!`
+    `if sensor.value:`
+        `print("Hello")`
+    `else:`
+        `if (j%2 == 0):`
+            `kit.servo[0].angle = 180`
+        `else:`
+            `kit.servo[0].angle = 0`
+    `sleep(0.01)  # debounce delay`
+    `j = j + 1`

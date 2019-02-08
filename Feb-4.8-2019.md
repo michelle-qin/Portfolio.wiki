@@ -37,3 +37,7 @@ Coded the Featherwing to move servo with proximity sensor (i.e. is metal is dete
             `kit.servo[0].angle = 0`
     `sleep(0.01)  # debounce delay`
     `j = j + 1`
+
+Update on kinetic wall project: We set the raspberry pi up and I was following a tutorial to install OpenCV 4.0 on the pi made by Learn OpenCV. I reached an error on step  4 with the line "git checkout." We are currently looking into it.
+
+For the Ball Wall: I added a DC motor and stepper motor and wrote code to move those with the proxim sensor.

@@ -1,3 +1,3 @@
 Links for programming stepper + DC motor: https://learn.adafruit.com/adafruit-stepper-dc-motor-featherwing/using-stepper-motors
 
-[[images/pic1]]
+[[images/pic1.png]]

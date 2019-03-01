@@ -1,1 +1,1 @@
-Hello 
+This past week, I've been continuing to work on the Ball Wall interactive components. The process thus far has been quite redundant and inefficient. Either the board or the software crashes, which causes a lot of complications. And, when that happens, I have to switch to another board which requires a different software that I have to review/relearn in order to program the board properly. So, the process with the featherboard has been very slow, unreliable, and confusing.

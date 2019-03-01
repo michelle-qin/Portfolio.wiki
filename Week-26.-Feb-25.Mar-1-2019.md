@@ -2,4 +2,4 @@ This past week, I've been continuing to work on the Ball Wall interactive compon
 
 A new update: I found out this week that we will not be using the components with the stepper motor on the wall (this makes sense because the stepper motor is just too large). So, I switched to a similar component that utilizes a servo motor. I'm currently in the process of learning how to program a servo motor with arduino. 
 
-[images
+[[images/pic4.jpg]]

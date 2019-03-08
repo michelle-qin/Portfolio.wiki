@@ -10,4 +10,4 @@ The approach that Joe suggested for rearranging my code was using a switch state
 
 The code has been pushed to GitHub and the kiosk saw a lot of success at the Moxi last night :-)
 
-I'm currently in the process of documenting the code. After that, I will jump right into the Ball Wall project. 
+I'm currently in the process of documenting the code. After that, I will jump back into the Ball Wall project. 

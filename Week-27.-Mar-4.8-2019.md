@@ -12,9 +12,3 @@ The code has been pushed to GitHub and the kiosk saw a lot of success at the Mox
 Below are photos of the finished product.
 
 I'm currently in the process of documenting the code. After that, I will jump back into the Ball Wall project. 
-
-[[images/SPS1.jpg]]
-_Snake Pendulum in action pt. 1_
-
-[[images/SPS2.jpg]]
-_Snake Pendulum in action pt. 2_

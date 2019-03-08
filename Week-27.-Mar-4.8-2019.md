@@ -9,5 +9,6 @@ So, to solve this, my first approach was to implement 2 independent timers for t
 The approach that Joe suggested for rearranging my code was using a switch statement to manage my states. Essentially, in the snake pendulum, there are 3 states: OFF (when the button is not pressed and the pendulums are not in action), ON (when the button is pressed to make the pendulums move in action), and WAITING (the brief moment when the pendulum returns to its original position after finishing their action). The switch statement would implement 3 cases to manage these different states. In the main loop, we will continuously call the switch statement to see what state we are currently in, and command the appropriate actions. Adding this to the code didn't require too much new code, and it made the overall structure much more clean, understandable, and logical. 
 
 The code has been pushed to GitHub and the kiosk saw a lot of success at the Moxi last night :-)
+Below are photos of the finished product.
 
 I'm currently in the process of documenting the code. After that, I will jump back into the Ball Wall project. 

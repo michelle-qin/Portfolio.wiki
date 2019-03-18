@@ -4,52 +4,52 @@ After that, I focused on working on the rotating part for the Ball Wall. I first
 
 Once I got a better basis, I started a new file to program the part myself. I was successful for the 1st "prototype." My code is below. 
 
-//TEST by Michelle//
+`//TEST by Michelle//`
 
-#include <Wire.h>
-#include <Adafruit_PWMServoDriver.h>
+`#include <Wire.h>`
+`#include <Adafruit_PWMServoDriver.h>`
 
-Adafruit_PWMServoDriver pwm = Adafruit_PWMServoDriver();
+`Adafruit_PWMServoDriver pwm = Adafruit_PWMServoDriver();`
 
-bool sensor_passed = true; 
+`bool sensor_passed = true; `
 
-void setup() {
-  // put your setup code here, to run once:
-  Serial.begin(9600);
-  Serial.println("Hello");
-  pwm.begin();
-  pwm.setPWMFreq(1000);
-}
+`void setup() {`
+  `// put your setup code here, to run once:`
+  `Serial.begin(9600);`
+  `Serial.println("Hello");`
+  `pwm.begin();`
+  `pwm.setPWMFreq(1000);`
+`}`
 
-void loop() {
-  // put your main code here, to run repeatedly:
-  int sensor_outside = digitalRead(5);
-  int sensor_inside = digitalRead(6);
+`void loop() {`
+  `// put your main code here, to run repeatedly:`
+  `int sensor_outside = digitalRead(5);`
+  `int sensor_inside = digitalRead(6);`
 
-  if (sensor_inside == 1) {    //no metal
-    pwm.setPWM(0, 1024, 3072);
-  }
-  else {
-    if (sensor_outside == 0) { // 0 = metal
-      updateSensorReading();
-    }
-    else {
-      pwm.setPWM(0, 0, 4096);
-      delay(500);
-    }
-  }
-}
+  `if (sensor_inside == 1) {    //no metal`
+    `pwm.setPWM(0, 1024, 3072);`
+  `}`
+  `else {`
+    `if (sensor_outside == 0) { // 0 = metal`
+      `updateSensorReading();`
+    `}`
+    `else {`
+      `pwm.setPWM(0, 0, 4096);`
+      `delay(500);`
+    `}`
+  `}`
+`}`
 
-void updateSensorReading() {
-    sensor_passed = true;
-    for (int i = 0; i < 3000; i++) {
-      Serial.println(i);
-      pwm.setPWM(0, 1024, 3072);
-    }
-  pwm.setPWM(0, 0, 4096);
-  sensor_passed = false;
-  delay(5000);
-}
+`void updateSensorReading() {`
+    `sensor_passed = true;`
+    `for (int i = 0; i < 3000; i++) {`
+      `Serial.println(i);`
+      `pwm.setPWM(0, 1024, 3072);`
+    `}`
+  `pwm.setPWM(0, 0, 4096);`
+  `sensor_passed = false;`
+  `delay(5000);`
+`}`
 
 
-However, this first prototype was not continuous --- it had a break in between its cycle. I'm currently fixing that so it runs in a continuous, smooth cycle.
+However, this first prototype was not continuous --- it had a break in between its cycle. I'm currently fixing that so it runs in a continuous, smooth cycle. That is my goal for this coming week. 

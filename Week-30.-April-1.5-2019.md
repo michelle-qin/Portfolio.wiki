@@ -7,4 +7,4 @@ I did notice one little issue which is that sometimes it takes the sensor a long
 Some new methods of debugging that I learned:
 From the example code on adafruit, we knew that there was a range for the pulselength of 150 to 600. Running the staircase across this range produced a variety of speeds. So, to check which exact ranges were producing what speeds, we created 3 different for loops that ran across different ranges (e.g. 150 - 300, 300 - 400, 400 - 600) and used a serial print line for each loop (e.g. "Phase A", "Phase B", "Phase C") to track each range. By doing this, we found that around pulselength 330-340 was the "neutral period" (the staircase would stop moving) and the ranges before and after that neutral period moved the staircase in a different direction. 
 
-[[images/Archimedes Staircase.jpg]]
+[[images/'Archimedes Staircase'.jpg]]

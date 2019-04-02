@@ -9,3 +9,5 @@ From the example code on adafruit, we knew that there was a range for the pulsel
 
 [[images/Archimedes Staircase.JPG]]
 _A photo of the Archimedes Staircase in action (do you see the metal ball?)_
+
+I cleaned up the code, added comments, and pushed it to GitHub. 

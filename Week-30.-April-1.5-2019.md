@@ -11,3 +11,7 @@ From the example code on adafruit, we knew that there was a range for the pulsel
 _A photo of the Archimedes Staircase in action (do you see the metal ball?)_
 
 I cleaned up the code, added comments, and pushed it to GitHub. 
+
+Next Steps:
+I will continue working on the Ball Wall, but I was told yesterday that some things have shifted with the project. While the Ball Wall team would still like to include interactive components such as the Archimedes Staircase and Ball Rotation, the team has recently updated the design of the wall to include new components, such as a gutter and a pulley, that can bring the balls to different stations. This new design requires software written up for it so I will be focusing on that in the near future, and get back to working on different interactive components afterwards. 
+Thus, I will now be working on the Arduino board instead of the Featherwing board. 

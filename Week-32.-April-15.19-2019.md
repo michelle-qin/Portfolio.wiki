@@ -1,0 +1,1 @@
+I was sick and didn't go to school from April 15-17. On the DPEA, I worked on mapping out a state machine for the Ball Wall. 

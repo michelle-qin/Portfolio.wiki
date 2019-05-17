@@ -1,0 +1,1 @@
+In the beginning of the week, I helped with some miscellaneous tasks e.g. cleaning up the DPEA, using the laser cutter to cut boards, tapping boards. In the middle of the week, I helped prepare/load the truck to leave for Maker Faire. 

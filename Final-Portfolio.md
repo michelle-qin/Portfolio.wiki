@@ -1,4 +1,4 @@
-As I wrap up senior year and my time at the DPEA, I will use this space to summarize my work from this past year. 
+As I wrap up senior year and my time at the DPEA, I will use this space to summarize my major projects and work from this past year. 
 
 1. Zoetrope
 
@@ -15,3 +15,5 @@ This was the first project that I worked on this school year. Zoetrope is a kios
 -check user control - if beam button is pressed, turn off beam and stop timer
 3. Reset Encoder
 -when motor is turned OFF, reset encoder to 0
+
+2. Snake Pendulum System

@@ -21,7 +21,12 @@ My Task: The project will include 2 individual buttons to control the 2 pendulum
 What I did: I created the code for SPS from scratch. Similar concept as the Zoetrope. The pneumatic cylinder (piston) activates the arm ; button includes two colors.
 
 A little fix needed to be made on the snake pendulum. What was happening was the button for the pendulums would turn green before the pendulums returned to their original position. This could be potentially misleading for kids/users who may interpret that green light as an "OK" to move the pendulum again, when in fact, we need to move the pendulum to its original position before anything can be done again. To fix this, I added a delay after the pendulum returned to its position. Some issues were encountered through this project (i.e. the pendulum wouldn't react the second time around when I first added the delay) so after trouble-shooting and rearranging the order of the code (and thus, the order that the code was read) the issue was fixed. Updated code pushed onto Github.
-Throughout this project, I especially learned the importance of mapping a flowchart of the code out before it's written. A little planning can go a long way. 
+
+Throughout this project, I especially learned the importance of mapping a flowchart of the code before it's written. Organizing a state machine (e.g. ON, OFF, WAITING) was super helpful in making the code more clear and logical (thereby reducing the potential for bugs). A little planning can go a long way. 
+
+[[images/SPS1.jpg]]
+
+[[images/SPS2.jpg]]
 
 Potential Idea for the Future: A feature that we would like the completed product to include is the ability for the two arms/pendulums to start their performance at the same time (the swinging patterns of the pendulums are designed to complement each other -- this can only be done when the two arms start moving at the same time, because that affects the swinging rhythm of the balls). I suggested the idea to incorporate a third button to the panel - a button that can move the 2 pendulums in motion at the same time. This can ensure the 2 pendulums start the same exact time (I’m not sure how precise it will be to have the 2 individual buttons for each pendulum being pushed at the same time - a slip of the hand may cause delay for a pendulum to start, and the only way to restart would to wait until the cycle ends (bc of the timer)) plus it emphasizes the main purpose of the project.
 
@@ -30,11 +35,11 @@ Mr. Gibson agreed with this idea, but the panel has already been made with the 2
 
 3. Ball Wall
 
-For the Ball Wall, I did 2 different things: a) Code individual components for the ball wall, b) Code rough draft for the Ball Wall 
+For the Ball Wall, I did 2 different things: a) Code individual, interactive components for the Ball Wall, b) Code rough draft for the Ball Wall  
 
 a) Adafruit Playground, Circuit Python, Mu, M4 Express Feather
-Experimented with these parts. 
-Coded Archimedes Staircase, 
+I experimented with these parts to code interactive components to be used on the Ball Wall. 
+For example, I coded the Archimedes Staircase and Ball Pump. 
 
 [[images/pic1.jpg]]
 _This is a photo of one of the interactive components that I am programming for the ball wall_
@@ -42,3 +47,5 @@ _This is a photo of one of the interactive components that I am programming for 
 _This is a photo of the featherwing board_
 [[images/pic3.jpg]]
 _This is another interactive component to be installed on the ball wall_
+
+b) Ball Wall 

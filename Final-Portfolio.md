@@ -48,4 +48,7 @@ _This is a photo of the featherwing board_
 [[images/pic3.jpg]]
 _This is another interactive component to be installed on the ball wall_
 
+[[images/Archimedes Staircase.JPG]]
+_A photo of the Archimedes Staircase in action (do you see the metal ball?)_
+
 b) Ball Wall 

@@ -2,7 +2,7 @@ As I wrap up senior year and my time at the DPEA, I will use this space to summa
 
 1. Zoetrope
 
-This was the first project that I worked on this school year. Zoetrope was a project that 
+This was the first project that I worked on this school year. Zoetrope is a kiosk that produces the illusion of motion by displaying a sequence of drawings that show progressive phases of a certain action; the effect can only be seen when the drawings are spun rapidly - like a flip-book, but using technology.
 
 1. When the Motor Button is Pressed to turn ON
 -turn on the motor

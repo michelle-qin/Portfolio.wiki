@@ -20,7 +20,7 @@ My Task: The project will include 2 individual buttons to control the 2 pendulum
 
 What I did: I created the code for SPS from scratch. Similar concept as the Zoetrope. The pneumatic cylinder (piston) activates the arm ; button includes two colors.
 
-A little fix needed to be made on the snake pendulum. What was happening was the button for the pendulums would turn green before the pendulums returned to their original position. This could be potentially misleading for kids/users who may interpret that green light as an "OK" to move the pendulum again, when in fact, we need to move the pendulum to its original position before anything can be done again. To fix this, I added a delay after the pendulum returned to its position. Some issues were encountered through this project (i.e. the pendulum wouldn't react the second time around when I first added the delay) so after trouble-shooting and rearranging the order of the code (and thus, the order that the code was read) the issue was fixed. Updated code pushed onto Github.
+A fix needed to be made on the snake pendulum. What was happening was the button for the pendulums would turn green before the pendulums returned to their original position. This could be potentially misleading for kids/users who may interpret that green light as an "OK" to move the pendulum again, when in fact, we need to move the pendulum to its original position before anything can be done again. To fix this, I added a delay after the pendulum returned to its position. Some issues were encountered through this project (i.e. the pendulum wouldn't react the second time around when I first added the delay) so after trouble-shooting and rearranging the order of the code (and thus, the order that the code was read) the issue was fixed. Updated code pushed onto Github.
 
 Throughout this project, I especially learned the importance of mapping a flowchart of the code before it's written. Organizing a state machine (e.g. ON, OFF, WAITING) was super helpful in making the code more clear and logical (thereby reducing the potential for bugs). A little planning can go a long way. 
 
@@ -54,3 +54,7 @@ _A photo of the Archimedes Staircase in action (do you see the metal ball?)_
 b) Ball Wall 
 In April, I was notified that some things have shifted with the project. While the Ball Wall team would still like to include interactive components such as the Archimedes Staircase and Ball Rotation, the team has recently updated the design of the wall to include new components, such as a gutter and a pulley, that can bring the balls to different stations. This new design requires software written up for it so I will be focusing on that in the near future, and get back to working on different interactive components afterwards. 
 Thus, I will now be working on the Arduino board instead of the Featherwing board. 
+
+My contribution: I created a comprehensive layout/flowchart for the code and started writing a basic framework for it. I worked on the code to operate a single Ball Gate, and started the code for the different cases (INITIAL, ACTIVE, INTERMITTENT) controlling the Ball Gate. 
+
+I had to leave for a conference out of town during the finalization of this project, so it was finished while I was gone. 

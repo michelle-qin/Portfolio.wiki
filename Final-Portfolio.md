@@ -35,9 +35,9 @@ Mr. Gibson agreed with this idea, but the panel has already been made with the 2
 
 3. Ball Wall
 
-For the Ball Wall, I did 2 different things: a) Code individual, interactive components for the Ball Wall, b) Code rough draft for the Ball Wall  
+For the Ball Wall, I did 2 different things: a) Code individual, interactive components for the Ball Wall, b) Create layout & Code framework for the Ball Wall  
 
-a) Adafruit Playground, Circuit Python, Mu, M4 Express Feather
+a) Adafruit Playground, Circuit Python, Mu, M4 Express Feather --
 I experimented with these parts to code interactive components to be used on the Ball Wall. 
 For example, I coded the Archimedes Staircase and Ball Pump. 
 
@@ -51,7 +51,7 @@ _This is another interactive component to be installed on the ball wall_
 [[images/Archimedes Staircase.JPG]]
 _A photo of the Archimedes Staircase in action (do you see the metal ball?)_
 
-b) Ball Wall 
+b) Ball Wall --
 In April, I was notified that some things have shifted with the project. While the Ball Wall team would still like to include interactive components such as the Archimedes Staircase and Ball Rotation, the team has recently updated the design of the wall to include new components, such as a gutter and a pulley, that can bring the balls to different stations. This new design requires software written up for it so I will be focusing on that in the near future, and get back to working on different interactive components afterwards. 
 Thus, I will now be working on the Arduino board instead of the Featherwing board. 
 

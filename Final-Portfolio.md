@@ -10,6 +10,6 @@ Also, to reset the encoder, I reset the encoder to 0 every time the motor is tur
 
 Going onto the beam situation: if the beam button is pressed to turn on, then the beam turns on. However, as with the motor situation, we want to turn off the beam at a certain time if it stays idle in order to conserve energy and reset the Zoetrope for the next user. To fix this, I created a timer for the beam that checks the user control - if the beam button is pressed, then turn off the beam and stop the timer - or turn off the beam after a certain amount of time. 
 
-This project turned out to be more complex than expected because, with two timers on the same project, there were some overlapping issues. Therefore, to solve this, I learned to code 
+This project turned out to be more complex than expected because, with one timer controlling both the beam and the motor, there were some overlapping issues. For example, when both the beam and motor are turned on, the motor could stop at the 30 second mark as it's supposed to, but the call for the beam to turn off would be overridden by the motor and the beam would stay on forever. To solve this, I implemented a second timer. After doing that, it seemed to be working. When the motor is turned on, any button press from the beam will reset the timer for both timers so they can work together. When motor is turned off, the beam will turn off after its timer.
 
 2. Snake Pendulum System

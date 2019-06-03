@@ -4,16 +4,12 @@ As I wrap up senior year and my time at the DPEA, I will use this space to summa
 
 This was the first project that I worked on this school year. Zoetrope is a kiosk that produces the illusion of motion by displaying a sequence of drawings that show progressive phases of a certain action; the effect can only be seen when the drawings are spun rapidly - like a flip-book, but using technology.
 
-1. When the Motor Button is Pressed to turn ON
--turn on the motor
--start the timer
--check encoder - if moved, restart timer at new speed
--check user control - if motor button is pressed, turn off motor, reset encoder speed to 0, and stop timer
-2. When the Beam Button is Pressed to turn ON
--turn on the beam
--start the timer
--check user control - if beam button is pressed, turn off beam and stop timer
-3. Reset Encoder
--when motor is turned OFF, reset encoder to 0
+The Zoetrope was started by students in previous years, but there were some issues that I was assigned to fix. First, the Zoetrope consists of a motor and beam control. When the motor button is pressed to turn on, the Zoetrope motor starts moving. However, the motor does not turn off unless the user presses the motor button again. This could be problematic as, in a busy environment like a museum, a user could forget to turn the motor off and the motor would continuously be running and wasting energy. Thus, I implemented a timer for the Zoetrope to check the user control - if the motor button is pressed, then turn off the motor and stop the timer - or turn off the motor after a certain amount of time. This became a little complicated as the Zoetrope also has an encoder that, if moved by the user, changes the speed at which the motor is running. To account for the encoder, I programmed the timer to check the encoder and, if the encoder is moved, restart the timer at the new speed. 
+
+Also, to reset the encoder, I reset the encoder to 0 every time the motor is turned off. 
+
+Going onto the beam situation: if the beam button is pressed to turn on, then the beam turns on. However, as with the motor situation, we want to turn off the beam at a certain time if it stays idle in order to conserve energy and reset the Zoetrope for the next user. To fix this, I created a timer for the beam that checks the user control - if the beam button is pressed, then turn off the beam and stop the timer - or turn off the beam after a certain amount of time. 
+
+This project turned out to be more complex than expected because, with two timers on the same project, there were some overlapping issues. Therefore, to solve this, I learned to code 
 
 2. Snake Pendulum System

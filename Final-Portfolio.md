@@ -1,4 +1,4 @@
-As I wrap up senior year and my time at the DPEA, I will use this space to summarize my major projects and work from this past year. 
+As I wrap up senior year and my time at the DPEA, I'm using this space to summarize my major projects and work from this past year. 
 
 1. Zoetrope
 
@@ -18,7 +18,7 @@ Started new project: Snake Pendulum System (SPS) What it is: 2 arms. Each arm ho
 
 My Task: The project will include 2 individual buttons to control the 2 pendulums. Pressing a button activates the pendulum so it swings into motion by moving the arm to a certain length. We want the buttons to be inactive after pressing it to move the pendulum into action, that way an accidental push on the button doesn’t immediately affect the performance of the pendulum. I’ll be using a similar concept to the Zoetrope to implement this objective - using 2 timers.
 
-What I did so far: I basically reorganized the Zoetrope code to fit this project. Much of what I wrote for Zoetrope can be used for SPS. The SPS is close to being built, so I currently cannot test my code on it. The pneumatic cylinder (piston) activates the arm ; button includes two colors.
+What I did so far: I created the code for SPS from scratch. Similar concept as the Zoetrope. The pneumatic cylinder (piston) activates the arm ; button includes two colors.
 
 Potential Idea: A feature that we would like the completed product to include is the ability for the two arms/pendulums to start their performance at the same time (the swinging patterns of the pendulums are designed to complement each other -- this can only be done when the two arms start moving at the same time, because that affects the swinging rhythm of the balls). I suggested the idea to incorporate a third button to the panel - a button that can move the 2 pendulums in motion at the same time. This can ensure the 2 pendulums start the same exact time (I’m not sure how precise it will be to have the 2 individual buttons for each pendulum being pushed at the same time - a slip of the hand may cause delay for a pendulum to start, and the only way to restart would to wait until the cycle ends (bc of the timer)) plus it emphasizes the main purpose of the project.
 
@@ -27,3 +27,14 @@ Mr. Gibson agreed with this idea, but the panel has already been made with the 2
 3. Ball Wall
 
 For the Ball Wall, I did 2 different things: a) Code individual components for the ball wall, b) Code rough draft for the Ball Wall 
+
+a) Adafruit Playground, Circuit Python, Mu, M4 Express Feather
+Experimented with these parts. 
+Coded Archimedes Staircase, 
+
+[[images/pic1.jpg]]
+_This is a photo of one of the interactive components that I am programming for the ball wall_
+[[images/pic2.jpg]]
+_This is a photo of the featherwing board_
+[[images/pic3.jpg]]
+_This is another interactive component to be installed on the ball wall_
